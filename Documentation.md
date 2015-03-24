@@ -5,9 +5,11 @@
 The library, `usb_io_interface.dll`, is a reproduction of the Windows DLL provided by the E-Bay merchants.
 The interface .h file is `lib/usb_io_device.h`.
 
-On Mac OS X the name of the library is `usb_io_interface.dylib`, on Linux - `usb_io_interface.so`.
+On Mac OS X the name of the library is `usb_io_interface.dylib`, on Linux - `libUsb_io_interface.so`.
 
-Documentation: `doc/Readme_USB-Relay-DLL.md`
+??? Consider other names for the DLL? 
+
+Documentation for the library: `doc/Readme_usb_io_interface_lib.md`
 
 # Bindings
 
