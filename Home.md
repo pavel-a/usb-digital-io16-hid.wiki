@@ -16,7 +16,7 @@ This repository contains only the host side software, no device firmware and no 
 
 ## Downloads
 
-Binary and source downloads are on the Releases page.
+NONE YET - watch this projects to get notified 
 
 
 **WE DO NOT TAKE RESPONSIBILITY FOR ANY DAMAGE**.  
