@@ -7,7 +7,7 @@ The goal of this small project is to provide open source API library for simple 
 
 The advantage of HID-based interface is that no kernel drivers and no simulated COM-ports are needed. It is easy to detect and address the connected devices.
 
-This repository contains only the host side software, no device firmware and no board design.
+This repository contains only the software for the host, no device-side firmware and board design.
 
 The vendors currently offer only API library for Windows, and only in binary form.
 **We are not associated with the manufacturer(s) of these devices or author(s) of the original software offered by eBay merchants**.
