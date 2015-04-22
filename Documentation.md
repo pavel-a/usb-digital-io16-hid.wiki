@@ -2,7 +2,7 @@
 # Dynamic Library for C/C++
 
 
-The library, `usb_io_interface.dll`, is a reconstruction of the Windows API provided by the E-Bay merchants.
+The library, `usb_io_interface.dll`, is a reconstruction of the Windows API provided by the h/w manufacturer.
 The interface .h file is `lib/usb_io_device.h`.
 
 On Mac OS X the name of the library is `usb_io_interface.dylib`, on Linux - `libUsb_io_interface.so`.
@@ -24,7 +24,7 @@ Documentation for the library: `doc/Readme_usb_io_interface_lib.md`
 
 `cd makemake && make `
 
-**Required to build:**
+_Required to build:_
 
 libusb-devel package + standard C development package (gcc, make).
 
@@ -37,19 +37,18 @@ The minimal target platform for 32-bit build is WinXP, for 64-bit build: Windows
 
 Besides of the library, the VS solution contains some tests and demo app.
 
-Windows build with GNU/Mingw compiler: not done.
 
-**Required to build:**
+_Required to build:_
 
-*    Windows, VS 2015 (current: CTP6) just this, and its matching SDK.
-*    Windows, VS 2013 Community edition, Upd.4: just this, and its matching SDK.
-*    Windows, VS 2008 (or VC++ Express), with Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!).
+*  VS 2015 (current: CTP6) just this, and its matching SDK.
+*  VS 2013 Community edition, Upd.4: just this, and its matching SDK.
+*  VS 2008 (or VC++ Express), with Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!).
 
 
 ## Mac
 
-**Required to build:**
+_Required to build:_
 
-Xcode 6.1 and IOKit framework
+Xcode 6.1 and IOKit frameworks
 
 The make-release-xxxx scripts copy build products to a "release" directory. The make-release scripts are per platform/environment, to copy files build in that environment. All these files can be combined in a single archive. Copying common files (docs, .h files, tests) is duplicated in each script (yep, that's bad).
