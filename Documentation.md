@@ -20,3 +20,36 @@ Documentation for the library: `doc/Readme_usb_io_interface_lib.md`
 
 ## How to build
 
+### Linux
+
+`cd makemake && make `
+
+**Required to build:**
+
+libusb-devel package + standard C development package (gcc, make).
+
+### Windows
+
+Run Visual Studio and open the solution in windows-VS dir. 
+Solution (.sln) and project files are specific for each supported VS version. Select desired configuration(s) and hit the Build button.
+
+The minimal target platform for 32-bit build is WinXP, for 64-bit build: Windows 7
+
+Besides of the library, the VS solution contains some tests and demo app.
+
+Windows build with GNU/Mingw compiler: not done.
+
+**Required to build:**
+
+*    Windows, VS 2015 (current: CTP6) just this, and its matching SDK.
+*    Windows, VS 2013 Community edition, Upd.4: just this, and its matching SDK.
+*    Windows, VS 2008 (or VC++ Express), with Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!).
+
+
+## Mac
+
+**Required to build:**
+
+Xcode 6.1 and IOKit framework
+
+The make-release-xxxx scripts copy build products to a "release" directory. The make-release scripts are per platform/environment, to copy files build in that environment. All these files can be combined in a single archive. Copying common files (docs, .h files, tests) is duplicated in each script (yep, that's bad).
