@@ -7,11 +7,12 @@ The goal of this small project is to provide open source API library for simple 
 
 The advantage of HID-based interface is that no kernel drivers and no simulated COM-ports are needed. It is easy to detect and address the connected devices.
 
+This repository contains only the host side software, no device firmware and no board design.
+
 The vendors currently offer only API library for Windows, and only in binary form.
 **We are not associated with the manufacturer(s) of these devices or author(s) of the original software offered by eBay merchants**.
 
 The project home page is on the [V-USB wiki](http://vusb.wikidot.com/project:usb-digital-i-o-hid-interface "USB digital I/O (HID interface)"). This is because the firmware of the device is based on [V-USB](http://www.obdev.at/products/vusb/index.html). V-USB enables very simple and low-cost USB hardware solutions.  
-This repository contains only the host side software, no device firmware and no board design.
 
 
 ## Downloads
