@@ -9,7 +9,7 @@ On Mac OS X the name of the library is `usb_io_interface.dylib`, on Linux - `lib
 
 ??? Consider other names for the lib? "USB digital IO" is not distinctive.
 
-Documentation for the library: `doc/Readme_usb_io_interface_lib.md`
+Documentation on the library functions is the file `doc/Readme_usb_io_interface_lib.md` [here.](https://github.com/pavel-a/usb-digital-io16-hid/blob/master/doc/Readme_usb_io_interface_lib.md)
 
 # Bindings
 
