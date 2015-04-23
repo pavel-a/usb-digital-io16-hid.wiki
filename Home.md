@@ -2,7 +2,7 @@
 
 ![](http://vusb.wdfiles.com/local--files/project:usb-digital-i-o-hid-interface/usb_io1.jpg)
 
-The goal of this small project is to provide open source API library for simple low-cost USB digital I/O modules made for someone named DCT
+The goal of this small project is to provide open source API library for simple low-cost USB digital I/O modules made by someone named DCT
 (search on eBay for "USB I/O data acquisition control module for Smart Home" and such).
 
 The advantage of HID-based interface is that no kernel drivers and no simulated COM-ports are needed. It is easy to detect and address the connected devices.
