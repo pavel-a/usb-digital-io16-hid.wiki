@@ -2,7 +2,7 @@
 
 ![](http://vusb.wdfiles.com/local--files/project:usb-digital-i-o-hid-interface/usb_io1.jpg)
 
-The goal of this small project is to provide open source API library for simple low-cost USB digital I/O modules made by someone named DCT
+The goal of this small project is to provide open source API library for simple low-cost digital I/O USB dongles made by someone named DCT
 (search on eBay for "USB I/O data acquisition control module for Smart Home" and such).
 
 The advantage of HID-based interface is that no kernel drivers and no simulated COM-ports are needed. It is easy to detect and address the connected devices.
@@ -19,7 +19,7 @@ The project home page is on the [V-USB wiki](http://vusb.wikidot.com/project:usb
 **Use this software on your own risk**.  
 **WE DO NOT ASSUME RESPONSIBILITY FOR ANY DAMAGE**.  
 
-Binary and source downloads are in Releases.
+Binary and source downloads are in [Releases](https://github.com/pavel-a/usb-digital-io16-hid/releases).
 
 ## Similar and related projects:
 
