@@ -40,8 +40,10 @@ Besides of the library, the VS solution contains some tests and demo app.
 
 _Required to build:_
 
-*  VS 2015 (current: CTP6) just this, and its matching SDK.
-*  VS 2013 Community edition, Upd.4: just this, and its matching SDK.
+One of following:
+
+*  VS 2015 and its matching SDK
+*  VS 2013 Community edition (Upd.4 or newer) and its matching SDK.
 *  VS 2008 (or VC++ Express), with Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!).
 
 
