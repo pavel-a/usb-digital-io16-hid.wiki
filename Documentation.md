@@ -1,5 +1,13 @@
 
-# Dynamic Library for C/C++
+## Device details
+
+See file doc/usb_hid_digital_io_16.md in the sources.
+
+## API functions
+
+See file doc/Readme_usb_io_interface_lib.md in the sources.
+
+## Dynamic Library for C/C++
 
 
 The library, `usb_io_interface.dll`, is a reconstruction of the Windows API provided by the h/w manufacturer.
@@ -11,7 +19,7 @@ On Mac OS X the name of the library is `usb_io_interface.dylib`, on Linux - `lib
 
 Documentation on the library functions is the file `doc/Readme_usb_io_interface_lib.md` [here.](https://github.com/pavel-a/usb-digital-io16-hid/blob/master/doc/Readme_usb_io_interface_lib.md)
 
-# Bindings
+## Bindings
 
  * Python (CPython) - using the CTYPES library
  * Lua - using the Alien library
@@ -47,10 +55,12 @@ One of following:
 *  VS 2008 (or VC++ Express), with Windows Driver Kit (WDK) 7.1 or newer for Win7 (not Win8 or Win10!).
 
 
-## Mac
+### Mac
 
 _Required to build:_
 
 Xcode 6.1 and IOKit frameworks
+
+### Wrap up
 
 The make-release-xxxx scripts copy build products to a "release" directory. The make-release scripts are per platform/environment, to copy files build in that environment. All these files can be combined in a single archive. Copying common files (docs, .h files, tests) is duplicated in each script (yep, that's bad).
