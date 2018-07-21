@@ -7,8 +7,7 @@ See file doc/usb_hid_digital_io_16.md in the sources.
 
 See file doc/Readme_usb_io_interface_lib.md in the sources.
 
-## Dynamic Library for C/C++
-
+## Shared Library for C/C++
 
 The library, `usb_io_interface.dll`, is a reconstruction of the Windows API provided by the h/w manufacturer.
 The interface .h file is `lib/usb_io_device.h`.
@@ -19,12 +18,8 @@ On Mac OS X the name of the library is `usb_io_interface.dylib`, on Linux - `lib
 
 Documentation on the library functions is the file `doc/Readme_usb_io_interface_lib.md` [here.](https://github.com/pavel-a/usb-digital-io16-hid/blob/master/doc/Readme_usb_io_interface_lib.md)
 
-## Bindings
 
- * Python (CPython) - using the CTYPES library
- * Lua - using the Alien library
- * .NET - using PInvoke (Consider: make a native .NET DLL using C++/CLI ?)
- * Java - ???
+[[Bindings for various languages|Library-bindings]] 
 
 ## How to build
 
